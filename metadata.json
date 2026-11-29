@@ -1,0 +1,6 @@
+{
+  "name": "Global Sign AI",
+  "description": "Plataforma mundial de comunicación bidireccional entre lenguas de señas (LSC, Libras, ASL) e idiomas hablados, con motor lexicográfico DBLSC INSOR 2006, núcleo semántico GSSE y avatar humano 3D.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
